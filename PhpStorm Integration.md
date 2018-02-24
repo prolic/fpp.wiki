@@ -18,6 +18,7 @@ Add a new file type, click at the "Recognized File Types" section on the "+ icon
 
 Put the name to "FPP" and description to "FPP files". Now add some keyword below:
 
+```
 =>
 _
 data
@@ -27,6 +28,7 @@ where
 {
 |
 }
+```
 
 Then click on OK.
 
