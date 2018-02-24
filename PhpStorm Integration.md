@@ -35,3 +35,29 @@ Then click on OK.
 At the "Registered Patterns" section, click on the "+ icon" and add "*.fpp", then click OK.
 
 [[/img/phpstorm_2.png|alt=add fpp file type]]
+
+3)
+
+Now let's configure the File Watcher.
+
+Click "File" -> "Settings" -> "Tools" -> "File Watchers"
+
+Click on the "+ icon" in the upper right corner and choose custom template.
+
+Put "FPP" as name.
+
+Select FPP as File type
+
+Select your Scope, if you don't have one, create it. Set it to "src" for example.
+
+Set "Programm" to "php"
+
+Set this as "Arguments": "home/sasa/fpp/bin/fpp.php $ProjectFileDir$/src $ProjectFileDir$/src/generated.php"
+
+Disable the checkbox "Auto-save edited files to trigger the watcher" - as by my experience this is really awkward.
+
+Select "On error" on "Show Console".
+
+Click OK. Try it out! Have fun!
+
+[[/img/phpstorm_3.png|alt=configure file watcher]]
