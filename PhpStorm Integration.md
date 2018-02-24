@@ -32,4 +32,4 @@ Then click on OK.
 
 At the "Registered Patterns" section, click on the "+ icon" and add "*.fpp", then click OK.
 
-
+[[/img/phpstorm_2.png|alt=add fpp file type]]
