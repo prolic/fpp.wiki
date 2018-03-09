@@ -16,7 +16,11 @@ Click "File" -> "Settings" -> "Editor" -> "File Types"
 
 Add a new file type, click at the "Recognized File Types" section on the "+ icon" in the upper right corner.
 
-Put the name to "FPP" and description to "FPP files". Now add some keyword below:
+Put the name to "FPP" and description to "FPP files".
+
+Add `//` as Line comment, `/*` as Block comment start and `*/` as Block comment end.
+
+Now add some keyword below:
 
 ```
 =>
