@@ -56,7 +56,7 @@ Select your Scope, if you don't have one, create it. Set it to "src" for example
 
 Set "Programm" to "php"
 
-Set this as "Arguments": "home/sasa/fpp/bin/fpp.php $ProjectFileDir$/src $ProjectFileDir$/src/generated.php"
+Set this as "Arguments": "home/sasa/fpp/bin/fpp.php $ProjectFileDir$/src"
 
 Disable the checkbox "Auto-save edited files to trigger the watcher" - as by my experience this is really awkward.
 
