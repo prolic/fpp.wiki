@@ -1,3 +1,5 @@
+Please read [Simple examples](Simple%20Examples) first.
+
 Derivings are kind of PHP's extends keyword, the following rules apply:
 
 - It's possible to derive multiple times
@@ -41,4 +43,4 @@ namespace Foo;
 data UserId = UserId deriving (Uuid);
 ```
 
-Wanna have [prooph](http://getprooph.org/) integration? check [prooph](prooph.md)
+Wanna have [prooph](http://getprooph.org/) integration? check [prooph](prooph)

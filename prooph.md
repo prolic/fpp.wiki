@@ -1,3 +1,5 @@
+Please read [Simple examples](Simple%20Examples) and [Derivings](Derivings) first.
+
 There are 5 deriving types for prooph messages:
 
 - AggregateChanged

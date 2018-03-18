@@ -55,4 +55,4 @@ namespace Foo {
 }
 ```
 
-Wanna see more? check [Derivings](Derivings.md)
+Wanna see more? check [Derivings](Derivings)
