@@ -43,4 +43,4 @@ namespace Foo;
 data UserId = UserId deriving (Uuid);
 ```
 
-Wanna have [prooph](http://getprooph.org/) integration? check [prooph](prooph)
+Wanna have [prooph components (http://getprooph.org/)](http://getprooph.org/) integration? check [prooph](prooph)
