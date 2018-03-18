@@ -1,0 +1,44 @@
+Derivings are kind of PHP's extends keyword, the following rules apply:
+
+- It's possible to derive multiple times
+- Some derivings are not compatible to each other (f.e. Command and ToArray cannot be mixed)
+
+There are 14 deriving types for now:
+
+- AggregateChanged
+- Command
+- DomainEvent
+- Enum
+- Equals
+- FromArray
+- FromScalar
+- FromString
+- Query
+- MicroAggregateChanged (not extending from prooph/eventsourcing, f.e. for prooph/micro)
+- ToArray
+- ToScalar
+- ToString
+- Uuid
+
+Okay, but as always, it's easier to see for yourself, so generate this code:
+
+```
+namespace Foo;
+data Person = Person { string $name, ?int $age } deriving (ToArray, Equals);
+```
+
+Or create some nice enum:
+
+```
+namespace Foo;
+data Color = Red | Blue | Green | Yellow deriving (Enum);
+```
+
+What about uuids?
+
+```
+namespace Foo;
+data UserId = UserId deriving (Uuid);
+```
+
+Wanna have [prooph](http://getprooph.org/) integration? check [prooph](prooph.md)
