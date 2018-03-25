@@ -36,6 +36,13 @@ namespace Foo;
 data Color = Red | Blue | Green | Yellow deriving (Enum);
 ```
 
+Even enums with value mapping:
+
+```console
+namespace Foo;
+data Color = Red | Blue | Yellow deriving (Enum) with (Red:'someThing', Blue: 13, Yellow:['key' => 'value']);
+```
+
 What about uuids?
 
 ```
