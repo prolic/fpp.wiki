@@ -29,6 +29,7 @@ data
 deriving
 namespace
 where
+with
 {
 |
 }
