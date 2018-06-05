@@ -50,4 +50,6 @@ namespace Foo;
 data UserId = UserId deriving (Uuid);
 ```
 
+Wanna see more? check [Conditions](Conditions)
+
 Wanna have [prooph components (http://getprooph.org/)](http://getprooph.org/) integration? check [prooph](prooph)
